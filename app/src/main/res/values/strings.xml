@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">BPlayer</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_audio">Audio</string>
+    <string name="nav_stream">Stream</string>
+    <string name="search_placeholder">Search folders, videos, or audio…</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_duration">Duration</string>
+    <string name="open_file_action">Open File</string>
+    <string name="network_stream_action">Stream URL</string>
+    <string name="grant_storage_permission_title">Media Library Access</string>
+    <string name="grant_storage_permission_body">Allow BPlayer to scan your device folders for videos and audio tracks, or open any file directly.</string>
+    <string name="grant_permission_button">Grant Access</string>
+    <string name="empty_videos_title">No video folders found</string>
+    <string name="empty_videos_subtitle">Add videos to your device, open a local file, or stream a network link.</string>
+    <string name="empty_audio_title">No audio files found</string>
+    <string name="empty_audio_subtitle">Supported formats: MP3, AAC, FLAC, WAV, and OGG.</string>
+    <string name="audio_mode_label">Audio Mode</string>
+    <string name="resume_video_label">Resume Video</string>
+    <string name="pip_mode_label">Picture-in-Picture</string>
+    <string name="tracks_subtitles_label">Audio &amp; Subtitles</string>
+    <string name="load_external_subtitle">Load External Subtitle (.srt, .vtt, .ass)</string>
+    <string name="subtitles_off">Off</string>
+    <string name="network_url_hint">https://, .m3u8, .mpd, or rtsp://</string>
+    <string name="network_title_hint">Optional stream title</string>
+    <string name="network_sub_hint">Optional subtitle URL (.srt / .vtt / .ass)</string>
+    <string name="play_stream_button">Start Stream</string>
+    <string name="invalid_url_error">Enter a valid HTTP, HTTPS, or RTSP media link.</string>
+    <string name="playback_channel_name">BPlayer Playback</string>
+    <string name="playback_channel_description">Media controls for background audio and video playback</string>
+</resources>

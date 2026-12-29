@@ -1,0 +1,6 @@
+{
+  "name": "BPlayer",
+  "description": "High-performance local and network media player with gesture controls, background audio mode, Picture-in-Picture, and multi-track subtitle support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
